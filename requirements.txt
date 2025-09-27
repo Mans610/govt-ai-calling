@@ -1,37 +1,40 @@
-aiohappyeyeballs==2.4.4
-aiohttp==3.11.10
-aiohttp-retry==2.8.3
-aiosignal==1.3.1
-annotated-types==0.7.0
-anyio==4.7.0
-attrs==24.2.0
-certifi==2024.8.30
-charset-normalizer==3.4.0
-click==8.1.7
-distro==1.9.0
-fastapi==0.115.6
-frozenlist==1.5.0
-h11==0.14.0
-httpcore==1.0.7
-httpx==0.28.1
-idna==3.10
-jiter==0.8.0
-multidict==6.1.0
-observable==0.3.2
-openai==1.57.1
-propcache==0.2.1
-pydantic==2.10.3
-pydantic_core==2.27.1
-PyJWT==2.10.1
-python-dotenv==1.0.1
-requests==2.32.3
-ringcentral==0.9.1
-sniffio==1.3.1
-starlette==0.41.3
-tqdm==4.67.1
-twilio==9.3.8
-typing_extensions==4.12.2
-urllib3==2.2.3
-uvicorn==0.32.1
-websockets==12.0
-yarl==1.18.3
+# Core Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-dotenv>=1.0.0
+
+# Speech Recognition (Whisper)
+openai-whisper
+faster-whisper>=0.10.0
+librosa>=0.10.1
+soundfile>=0.10.2
+
+# NLP & AI Models
+torch>=2.0.0
+transformers>=4.35.2
+sentence-transformers>=2.2.2
+numpy>=1.26.4
+scipy>=1.11.4
+
+# Multilingual Support
+tokenizers>=0.15.0
+accelerate>=0.24.1
+
+# Phone & Communication
+twilio>=8.10.0
+
+# Database & Storage
+sqlalchemy>=2.0.23
+
+# Audio Processing
+pyaudio>=0.2.13
+pydub>=0.25.1
+
+# Utilities
+requests>=2.31.0
+python-multipart>=0.0.6
+aiofiles>=23.2.0
+jinja2>=3.1.2
+
+# Performance & Monitoring
+psutil>=5.9.6
